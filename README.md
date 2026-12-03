@@ -100,3 +100,9 @@ See [SECURITY.md](SECURITY.md) for operational boundaries and [docs/CASE_STUDY.m
 Deploy this operator tool internally, not as a public unauthenticated scanner. Use verified public work samples to support proposals, while growing a trusted public agency website with relevant service pages, real case studies, search performance measurement and a working contact funnel. **The project does not replace direct sales or guarantee opportunities.**
 
 Developed as an engineering proof of concept for NextGen Tech Solutions.
+
+---
+
+### Contact & Collaboration
+
+**Telegram:** [@Mukhtiarali_99](https://t.me/Mukhtiarali_99)
